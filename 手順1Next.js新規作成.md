@@ -63,5 +63,5 @@ cd nextjs-calendar-project
 npm install
 npm run dev
 ```
-
+http://localhost:3000
 
