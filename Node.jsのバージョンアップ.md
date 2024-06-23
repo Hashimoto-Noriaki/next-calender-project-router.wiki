@@ -14,6 +14,19 @@ You are using Node.js 15.4.0. For Next.js, Node.js version >= v18.17.0 is requir
 # Node.jsのダウンロード
 https://nodejs.org/en/download/package-manager
 
+### 対処法
+```
+nvm use 22
+```
+22は最新版
+
+```
+node -v
+```
+インストールされているバージョン確認
+```
+nvm ls
+```
 #### 対処法 1.Node.jsのバージョンアップ手順
 nvmのインストール
 nvm (Node Version Manager)を使用して、簡単にNode.jsのバージョンを管理できます。まだnvmをインストールしていない場合は、以下のコマンドを実行してインストールします。
