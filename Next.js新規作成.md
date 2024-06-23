@@ -55,6 +55,7 @@ Success! Created nextjs-calendar-project at /Users/hashimotonoriaki/git/calender
 ```
 npx create-next-app@latest アプリ名 --typescript
 ```
+srvディレクトリ作成
 
 ### 3.サーバー起動
 ```
