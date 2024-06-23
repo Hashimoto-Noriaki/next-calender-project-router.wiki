@@ -1,0 +1,1 @@
+https://zenn.dev/norihashimo/articles/473892750964cf
