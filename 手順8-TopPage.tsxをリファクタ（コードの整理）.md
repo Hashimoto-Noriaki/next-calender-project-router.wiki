@@ -28,7 +28,7 @@ export const NotLoginLayout = () => {
 }
 ```
 
-そして、```propsとしてchildrenを受け取れるようにし、mainタグ内にchildrenを埋め込む```
+### ```propsとしてchildrenを受け取れるようにし、mainタグ内にchildrenを埋め込む```
 
 ```templates/NotLoginLayout.tsx
 import { ReactNode } from "react";
@@ -58,7 +58,7 @@ export const NotLoginLayout = ({ children }: PropsType) => {
   );
 }
 ```
-***TopPage.tsxにてNotLoginLayoutコンポーネントを作成***。
+### TopPage.tsxにてNotLoginLayoutコンポーネントを作成***。
 ```pages/TopPage.tsx
 import { NotLoginLayout } from "../templates/NotLoginLayout";
 
@@ -80,6 +80,50 @@ export const TopPage = () => {
   );
 }
 ```
+
+### button部分は今後使い回すので、コンポーネントとして切り出す
+```components/atoms配下```に```PrimaryBtn.tsxを作成```し、```ログインボタン部分を貼り付ける```
+
+ボタンのテキストに関しては、様々な部分にて使い回すのでchildrenとして受け取れるように。
+```atoms/PrimaryBtn.tsx
+import { ReactNode } from "react";
+
+type PropsType = {
+  children: ReactNode
+}
+
+export const PrimaryBtn = ({ children }: PropsType) => {
+  return (
+    <button className="bg-lime-800 text-white p-4 text-lg rounded-lg">
+      {children}
+    </button>
+  );
+};
+```
+### PrimaryBtnコンポーネントをTopPage.tsxにて使用
+
+```pages/TopPage.tsx
+import { PrimaryBtn } from "../components/atoms/PrimaryBtn";#追記
+import { NotLoginLayout } from "../components/templates/NotLoginLayout";
+
+export const TopPage = () => {
+  return (
+    <NotLoginLayout>
+      <div className="text-center">
+        <h1 className="text-7xl logo">スケジュール管理APP</h1>
+        <p className="pt-[10vh] text-5xl">
+          お互いのスケジュールを管理するアプリです
+        </p>
+        <div className="pt-[20vh]">
+          <PrimaryBtn>ログイン</PrimaryBtn>#追記
+        </div>
+      </div>
+    </NotLoginLayout>
+  );
+}
+export default TopPage;
+```
+
 
 
 
