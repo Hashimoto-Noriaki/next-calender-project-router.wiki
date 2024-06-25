@@ -63,5 +63,29 @@ npm install
 npm run dev
 ```
 
+# 根本的な原因はこれ
+
+```
+(base) hashimotonoriaki@MacBook-Pro-3 nextjs-calendar-project % 
+which -a node
+/Users/hashimotonoriaki/.nodenv/shims/node
+/Users/hashimotonoriaki/.volta/bin/node
+/Users/hashimotonoriaki/.nodenv/shims/node
+/Users/hashimotonoriaki/.nodenv/shims/node
+/Users/hashimotonoriaki/.volta/bin/node
+/Users/hashimotonoriaki/.nvm/versions/node/v20.15.0/bin/node
+/Users/hashimotonoriaki/.nodenv/shims/node
+#上が原因
+(base) hashimotonoriaki@MacBook-Pro-3 nextjs-calendar-project % 
+rm -rf ~/.nodenv
+(base) hashimotonoriaki@MacBook-Pro-3 nextjs-calendar-project % 
+rm -rf ~/.volta 
+(base) hashimotonoriaki@MacBook-Pro-3 nextjs-calendar-project % 
+source ~/.zshrc 
+(base) hashimotonoriaki@MacBook-Pro-3 nextjs-calendar-project % 
+rm -rf ~/.nodenv/shims
+(base) hashimotonoriaki@MacBook-Pro-3 nextjs-calendar-project % 
+which -a node
+```
 
 
