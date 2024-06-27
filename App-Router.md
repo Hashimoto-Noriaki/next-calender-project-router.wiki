@@ -1,0 +1,3 @@
+- _app.tsxはLayout.tsx
+- page.tsxはルートページ（以前のindex.tsx）を定義
+- 
