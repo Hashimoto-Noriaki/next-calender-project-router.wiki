@@ -102,6 +102,7 @@ export const PrimaryBtn = ({ children }: PropsType) => {
 ```
 ### PrimaryBtnコンポーネントをTopPage.tsxにて使用
 
+
 ```pages/TopPage.tsx
 import { PrimaryBtn } from "../components/atoms/PrimaryBtn";#追記
 import { NotLoginLayout } from "../components/templates/NotLoginLayout";
